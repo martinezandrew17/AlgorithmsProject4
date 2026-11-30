@@ -1,4 +1,4 @@
-ALGORITHM FindFirst(A,w)
+Algorithm FindFirst(A,w)
 // Input: string A of length n, word w of length m
 // Output: Indeex where w first starts in A, or -1 if it is not there
 
@@ -9,3 +9,15 @@ for i <- 0 to n - m do
     if j = m then
         return i 
 return -1
+
+Algorithm FindTargets(A, B)
+// Inputs: string A, array B of K target words
+// Outputs: start indices in ascending order, and the matching words 
+
+found <- empty list of (index, word) pairs
+for each word W in B do 
+    w <- lowercase(w)
+    idx <- FindFirst(A, w)
+    if idx != -1 then 
+        append (idx, w) to found
+
