@@ -1,0 +1,11 @@
+ALGORITHM FindFirst(A,w)
+// Input: string A of length n, word w of length m
+// Output: Indeex where w first starts in A, or -1 if it is not there
+
+for i <- 0 to n - m do
+    j <- 0
+    while j <- m and A[i + j] = w[j] do 
+        j <- j + 1
+    if j = m then
+        return i 
+return -1
