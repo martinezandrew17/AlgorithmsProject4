@@ -21,3 +21,16 @@ for each word W in B do
     if idx != -1 then 
         append (idx, w) to found
 
+// Insertion sort the pairs by index
+for i <- 1 to length(found) - 1 do 
+    key <- found[i]
+    j <- i - 1
+    while j >= 0 and found[j].index > key.index do 
+        found[j + 1] <- found[j]
+        j <- j - 1
+    found[j + 1] <- key
+
+Output_order <- indixes from found
+Output_array <- words from found
+print Output_array, Output_array
+return Output_order, Output_array
