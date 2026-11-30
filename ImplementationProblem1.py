@@ -25,5 +25,17 @@ def find_targets(A, B):
         if idx != -1:
             found.append((idx, word))
 
-    # Insertion sort thhe pairs by index (ascending order of appearance)
+    # Insertion sort thhe pairs by index
+    for i in range(1, len(found)):
+        key = found[i]
+        j = i - 1
+        while j >= 0 and found[j][0] > key[0]:
+            found[j + 1] = found[j]
+            j -= 1
+        found[j + 1] = key
+
+    output_order = [pair[0] for pair in found]
+    output_array = [pair[1] for pair in found]
+    return output_order, output_array
+
 
