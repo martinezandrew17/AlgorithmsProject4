@@ -25,5 +25,5 @@ def find_targets(A, B):
         if idx != -1:
             found.append((idx, word))
 
-    
+    # Insertion sort thhe pairs by index (ascending order of appearance)
 
