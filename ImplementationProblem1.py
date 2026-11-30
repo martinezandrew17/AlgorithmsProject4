@@ -18,4 +18,12 @@ def find_first(text, word):
 
 def find_targets(A, B):
     """Returns (output_order, output_array) for string A and word list B."""
+    found  = [] # list of (index, word) pairs
+    for word in B:
+        word = word.lower() # spec says all words are lowercase
+        idx = find_first(A, word)
+        if idx != -1:
+            found.append((idx, word))
+
+    
 
