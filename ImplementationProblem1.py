@@ -38,4 +38,23 @@ def find_targets(A, B):
     output_array = [pair[1] for pair in found]
     return output_order, output_array
 
+def main():
+    inputs = [
+        ("sanoaklandrialtofullertonmarcolongbreacoronamodestoclovissimithousand",
+         ["brea", "modesto", "clovis", "corona"]),
+        ("marcopolmonafremontrialtofullertonmarcolongfresnochinoclovissimisalinas",
+          ["fullerton", "chino", "Fremont", "fresno"]),
+        ("torranceoaklandrialtomarcooxnardchinofresnoirvineclovissimiorange",
+          ["Oxnard", "irvine", "orange", "marco"]),
+    ]
+
+    for num, (A, B) in enumerate(inputs, start = 1):
+        order, words = find_targets(A,B)
+        print(f"Input {num}: ")
+        print(f"  Output_order = {order}")
+        print(f"  Output_array = {words}")
+        print()
+
+if __name__ == "__main__":
+    main()
 
