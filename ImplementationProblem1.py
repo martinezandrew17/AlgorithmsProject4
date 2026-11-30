@@ -1,0 +1,21 @@
+# CPSC 335 - Project 4, Algorithm 1: Target Terms or Substrings
+# Andrew Martinez
+# Finds where each word in B starts inside the string A, then
+# reports the indixes and words in the order they appear in A.
+
+def find_first(text, word):
+    """Brute-force string match. Returns the first index where word
+    starts in text, or -1 if it does not appear."""
+    n = len(text);
+    m = len(word);
+    for i in range(n - m + 1):
+        j = 0
+        while j < m and text[i + j] == word[j]: # every possible start position
+            j += 1
+        if j == m: # all m characters matched
+            return i
+    return -1
+
+def find_targets(A, B):
+    """Returns (output_order, output_array) for string A and word list B."""
+
