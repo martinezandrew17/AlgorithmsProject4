@@ -1,0 +1,36 @@
+# Project 4
+# CPSC 335
+# Dyllan Cummings
+# 12/4/26
+
+Algorithm MergeSortedArrays(all_lists)
+
+    Create an empty array called merged_list
+    Create an empty min_heap
+
+    For each array in all_lists:
+
+        If the array is not empty:
+
+            Insert the first element into min_heap
+            Include its array index and element index
+
+    While min_heap is not empty:
+
+        Remove the smallest element from min_heap
+
+        Retrieve its value, array index, and element index
+
+        Append the value to merged_list
+
+        Calculate the index of the next element
+        by adding 1 to the current element index
+
+        If the next element exists in the original array:
+
+            Insert the next element into min_heap
+            Include its array index and element index
+
+    Return merged_list
+
+End
